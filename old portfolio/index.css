@@ -395,3 +395,23 @@ nav {
         padding: 9px 13px;
     }
 }
+
+.project-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.project-actions .btn {
+    margin: 5px 0 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2c3e50;
+    color: white;
+    margin-top: 40px;
+}
